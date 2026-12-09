@@ -3,7 +3,7 @@ class Solution {
         int m = s.length();
         int n = sub.length();
 
-        Map<Character, Set<Character>> mp = new HashMap<>(); //You can also use boolean[][] mp = new boolean[128][128]; where mp[from][to] =  true means mapping exists
+        Map<Character, Set<Character>> mp = new HashMap<>(); 
         for (char[] mapping : mappings) {
             char from = mapping[0];
             char to = mapping[1];
